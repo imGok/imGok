@@ -2,4 +2,4 @@
 
 **I build software and grow tiny trees.**
 
-<sub>Toulouse, France · Weather by [Open-Meteo](https://open-meteo.com/)</sub>
+<sub>Toulouse, France</sub>
