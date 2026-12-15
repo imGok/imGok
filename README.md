@@ -1,3 +1,5 @@
-# Flutter addict
+![A sleeping British Shorthair, a bonsai and a desk overlooking Toulouse](./desk.svg)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=imgok&layout=compact&theme=synthwave)](https://github.com/anuraghazra/github-readme-stats)
+**I build software and grow tiny trees.**
+
+<sub>Toulouse, France · Weather by [Open-Meteo](https://open-meteo.com/)</sub>

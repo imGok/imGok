@@ -1,0 +1,4 @@
+Pour tester, copie desk.svg et la première ligne de README.md dans ton dépôt de profil.
+Pour activer la météo, ajoute aussi build.py, update.py et .github/workflows/desk.yml à la racine en conservant les chemins. Garde le crédit Open-Meteo dans le README.
+Lance Toulouse desk dans Actions une première fois. Le workflow demande le droit d’écrire sur la branche par défaut et vérifie la météo chaque heure. Il crée un commit uniquement si le décor change. Si l’API échoue la dernière scène reste visible.
+day.svg et night.svg sont les variantes fixes animées sans météo. Remplace desk.svg par le nom souhaité dans le README pour en choisir une.
